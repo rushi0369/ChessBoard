@@ -1,0 +1,47 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* App container */
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Board layout */
+.board-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.board {
+  display: grid;
+  grid-template-columns: repeat(8, 50px);
+  grid-auto-rows: 50px;
+  gap: 0px;
+  border: 2px solid #333;
+}
+.square {
+  width: 50px;
+  height: 50px;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+.controls {
+  display: flex;
+  gap: 8px;
+}
+.reset-btn {
+  padding: 6px 12px;
+  color: #333;
+  border: 1px solid #333;
+  background: #fff;
+  cursor: pointer;
+}
